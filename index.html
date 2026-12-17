@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Our song</title>
+<style>
+body{margin:0;display:grid;place-items:center;min-height:100svh;background:radial-gradient(ellipse at 50% 34%,#583627,transparent 52%),#140e18;color:#fff4df;text-align:center;font:20px/1.6 Georgia,serif}
+main{padding:24px}svg{width:160px;color:#ffda99;filter:drop-shadow(0 0 14px #ff983d)}
+h1{font:italic clamp(48px,12vw,84px) Georgia;margin:18px 0}
+small{display:block;color:#ffda99;font:12px system-ui;letter-spacing:.24em;text-transform:uppercase}
+audio{max-width:85vw;margin-top:24px}
+</style>
+<main>
+<svg viewBox="0 0 160 142" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+<circle cx="80" cy="69" r="52"/><path d="M80 17V0M68 17V9H92V17M80 92C13 48 69 34 80 59C91 34 147 48 80 92Z" fill="currentColor"/>
+<path d="M12 30v20M2 40h20M144 89v24M132 101h24M34 118v14M27 125h14"/>
+</svg>
+<small>For my love</small>
+<h1>Our song</h1>
+<p id="note">A little Christmas surprise<br>is on its way.</p>
+<audio controls hidden preload="metadata" src="song.mp3" onloadedmetadata="this.hidden=false;document.getElementById('note').hidden=true"></audio>
+</main>
+</html>
