@@ -153,7 +153,7 @@ search.addEventListener('input', renderList);
 for (const event of ['wheel', 'touchstart', 'pointerdown', 'keydown']) {
   lyricsBox.addEventListener(event, () => {manualScrollUntil = performance.now() + 6000;}, {passive: true});
 }
-fetch('songs.json').then(response => {
+fetch('songs.json', {cache: 'no-store'}).then(response => {
   if (!response.ok) throw new Error('Playlist unavailable');
   return response.json();
 }).then(data => {

@@ -3,10 +3,18 @@
     "id": "two-worlds",
     "title": "Two Worlds, One Home",
     "artist": "Attila",
+    "src": "music/two-worlds-one-home-final.mp3",
+    "duration": 311.83,
+    "lyrics": "lyrics-final.json",
+    "featured": true
+  },
+  {
+    "id": "two-worlds-old",
+    "title": "Two Worlds, One Home (Old version)",
+    "artist": "Attila",
     "src": "music/two-worlds-one-home.mp3",
     "duration": 307.9,
-    "lyrics": "lyrics.json",
-    "featured": true
+    "lyrics": "lyrics.json"
   },
   {
     "id": "4c4abdccb6926fff",

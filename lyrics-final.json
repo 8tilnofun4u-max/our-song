@@ -1,0 +1,3032 @@
+{
+  "title": "Two Worlds, One Home",
+  "lines": [
+    {
+      "text": "Mariah Carey's thawed again,",
+      "start": 16.6,
+      "end": 19.2,
+      "words": [
+        {
+          "text": "Mariah",
+          "start": 16.6,
+          "end": 17.02
+        },
+        {
+          "text": "Carey's",
+          "start": 17.02,
+          "end": 17.84
+        },
+        {
+          "text": "thawed",
+          "start": 17.84,
+          "end": 18.14
+        },
+        {
+          "text": "again,",
+          "start": 18.14,
+          "end": 19.2
+        }
+      ]
+    },
+    {
+      "text": "Christmas time is here,",
+      "start": 19.5,
+      "end": 22.0,
+      "words": [
+        {
+          "text": "Christmas",
+          "start": 19.5,
+          "end": 19.5
+        },
+        {
+          "text": "time",
+          "start": 19.5,
+          "end": 20.46
+        },
+        {
+          "text": "is",
+          "start": 20.46,
+          "end": 21.4
+        },
+        {
+          "text": "here,",
+          "start": 21.4,
+          "end": 22.0
+        }
+      ]
+    },
+    {
+      "text": "The streets are dressed in shining lights,",
+      "start": 22.9,
+      "end": 25.6,
+      "words": [
+        {
+          "text": "The",
+          "start": 22.9,
+          "end": 22.94
+        },
+        {
+          "text": "streets",
+          "start": 22.94,
+          "end": 23.16
+        },
+        {
+          "text": "are",
+          "start": 23.16,
+          "end": 23.42
+        },
+        {
+          "text": "dressed",
+          "start": 23.42,
+          "end": 23.74
+        },
+        {
+          "text": "in",
+          "start": 23.74,
+          "end": 24.1
+        },
+        {
+          "text": "shining",
+          "start": 24.1,
+          "end": 24.62
+        },
+        {
+          "text": "lights,",
+          "start": 24.62,
+          "end": 25.6
+        }
+      ]
+    },
+    {
+      "text": "And you're my favourite part of the year.",
+      "start": 25.76,
+      "end": 29.62,
+      "words": [
+        {
+          "text": "And",
+          "start": 25.76,
+          "end": 25.76
+        },
+        {
+          "text": "you're",
+          "start": 25.76,
+          "end": 26.16
+        },
+        {
+          "text": "my",
+          "start": 26.16,
+          "end": 26.64
+        },
+        {
+          "text": "favourite",
+          "start": 26.64,
+          "end": 27.18
+        },
+        {
+          "text": "part",
+          "start": 27.18,
+          "end": 27.86
+        },
+        {
+          "text": "of",
+          "start": 27.86,
+          "end": 28.18
+        },
+        {
+          "text": "the",
+          "start": 28.18,
+          "end": 28.4
+        },
+        {
+          "text": "year.",
+          "start": 28.4,
+          "end": 29.62
+        }
+      ]
+    },
+    {
+      "text": "You came from islands kissed by sunshine,",
+      "start": 30.5,
+      "end": 33.36,
+      "words": [
+        {
+          "text": "You",
+          "start": 30.5,
+          "end": 30.66
+        },
+        {
+          "text": "came",
+          "start": 30.66,
+          "end": 30.9
+        },
+        {
+          "text": "from",
+          "start": 30.9,
+          "end": 31.14
+        },
+        {
+          "text": "islands",
+          "start": 31.14,
+          "end": 31.56
+        },
+        {
+          "text": "kissed",
+          "start": 31.56,
+          "end": 31.98
+        },
+        {
+          "text": "by",
+          "start": 31.98,
+          "end": 32.44
+        },
+        {
+          "text": "sunshine,",
+          "start": 32.44,
+          "end": 33.36
+        }
+      ]
+    },
+    {
+      "text": "I came from a land so far away,",
+      "start": 33.48,
+      "end": 36.36,
+      "words": [
+        {
+          "text": "I",
+          "start": 33.48,
+          "end": 33.48
+        },
+        {
+          "text": "came",
+          "start": 33.48,
+          "end": 33.8
+        },
+        {
+          "text": "from",
+          "start": 33.8,
+          "end": 34.24
+        },
+        {
+          "text": "a",
+          "start": 34.24,
+          "end": 34.4
+        },
+        {
+          "text": "land",
+          "start": 34.4,
+          "end": 34.66
+        },
+        {
+          "text": "so",
+          "start": 34.66,
+          "end": 34.98
+        },
+        {
+          "text": "far",
+          "start": 34.98,
+          "end": 35.36
+        },
+        {
+          "text": "away,",
+          "start": 35.36,
+          "end": 36.36
+        }
+      ]
+    },
+    {
+      "text": "Two different worlds, two different stories,",
+      "start": 36.52,
+      "end": 39.48,
+      "words": [
+        {
+          "text": "Two",
+          "start": 36.52,
+          "end": 36.62
+        },
+        {
+          "text": "different",
+          "start": 36.62,
+          "end": 36.9
+        },
+        {
+          "text": "worlds,",
+          "start": 36.9,
+          "end": 37.8
+        },
+        {
+          "text": "two",
+          "start": 37.8,
+          "end": 37.98
+        },
+        {
+          "text": "different",
+          "start": 37.98,
+          "end": 38.48
+        },
+        {
+          "text": "stories,",
+          "start": 38.48,
+          "end": 39.48
+        }
+      ]
+    },
+    {
+      "text": "Who knew our paths would cross one day?",
+      "start": 39.82,
+      "end": 43.18,
+      "words": [
+        {
+          "text": "Who",
+          "start": 39.82,
+          "end": 40.02
+        },
+        {
+          "text": "knew",
+          "start": 40.02,
+          "end": 40.18
+        },
+        {
+          "text": "our",
+          "start": 40.18,
+          "end": 40.42
+        },
+        {
+          "text": "paths",
+          "start": 40.42,
+          "end": 40.84
+        },
+        {
+          "text": "would",
+          "start": 40.84,
+          "end": 41.08
+        },
+        {
+          "text": "cross",
+          "start": 41.08,
+          "end": 41.48
+        },
+        {
+          "text": "one",
+          "start": 41.48,
+          "end": 41.86
+        },
+        {
+          "text": "day?",
+          "start": 41.86,
+          "end": 43.18
+        }
+      ]
+    },
+    {
+      "text": "Now here we are in winter weather,",
+      "start": 43.96,
+      "end": 46.5,
+      "words": [
+        {
+          "text": "Now",
+          "start": 43.96,
+          "end": 44.26
+        },
+        {
+          "text": "here",
+          "start": 44.26,
+          "end": 44.52
+        },
+        {
+          "text": "we",
+          "start": 44.52,
+          "end": 44.72
+        },
+        {
+          "text": "are",
+          "start": 44.72,
+          "end": 45.14
+        },
+        {
+          "text": "in",
+          "start": 45.14,
+          "end": 45.48
+        },
+        {
+          "text": "winter",
+          "start": 45.48,
+          "end": 45.86
+        },
+        {
+          "text": "weather,",
+          "start": 46.12,
+          "end": 46.5
+        }
+      ]
+    },
+    {
+      "text": "Building dreams beneath Dutch skies,",
+      "start": 47.08,
+      "end": 49.3,
+      "words": [
+        {
+          "text": "Building",
+          "start": 47.08,
+          "end": 47.12
+        },
+        {
+          "text": "dreams",
+          "start": 47.12,
+          "end": 47.72
+        },
+        {
+          "text": "beneath",
+          "start": 47.72,
+          "end": 48.26
+        },
+        {
+          "text": "Dutch",
+          "start": 48.26,
+          "end": 48.58
+        },
+        {
+          "text": "skies,",
+          "start": 48.58,
+          "end": 49.3
+        }
+      ]
+    },
+    {
+      "text": "And even when the rain keeps falling,",
+      "start": 50.66,
+      "end": 52.98,
+      "words": [
+        {
+          "text": "And",
+          "start": 50.66,
+          "end": 50.68
+        },
+        {
+          "text": "even",
+          "start": 50.68,
+          "end": 51.02
+        },
+        {
+          "text": "when",
+          "start": 51.02,
+          "end": 51.28
+        },
+        {
+          "text": "the",
+          "start": 51.28,
+          "end": 51.52
+        },
+        {
+          "text": "rain",
+          "start": 51.52,
+          "end": 51.76
+        },
+        {
+          "text": "keeps",
+          "start": 51.76,
+          "end": 52.16
+        },
+        {
+          "text": "falling,",
+          "start": 52.16,
+          "end": 52.98
+        }
+      ]
+    },
+    {
+      "text": "There's a little sunshine in your eyes.",
+      "start": 53.38,
+      "end": 56.82,
+      "words": [
+        {
+          "text": "There's",
+          "start": 53.38,
+          "end": 53.54
+        },
+        {
+          "text": "a",
+          "start": 53.54,
+          "end": 53.66
+        },
+        {
+          "text": "little",
+          "start": 53.66,
+          "end": 53.86
+        },
+        {
+          "text": "sunshine",
+          "start": 53.86,
+          "end": 54.36
+        },
+        {
+          "text": "in",
+          "start": 54.36,
+          "end": 55.1
+        },
+        {
+          "text": "your",
+          "start": 55.1,
+          "end": 55.44
+        },
+        {
+          "text": "eyes.",
+          "start": 55.44,
+          "end": 56.82
+        }
+      ]
+    },
+    {
+      "text": "Two worlds, one home, one melody,",
+      "start": 57.08,
+      "end": 60.32,
+      "words": [
+        {
+          "text": "Two",
+          "start": 57.08,
+          "end": 57.3
+        },
+        {
+          "text": "worlds,",
+          "start": 57.3,
+          "end": 57.68
+        },
+        {
+          "text": "one",
+          "start": 57.68,
+          "end": 58.12
+        },
+        {
+          "text": "home,",
+          "start": 58.12,
+          "end": 58.72
+        },
+        {
+          "text": "one",
+          "start": 58.72,
+          "end": 59.14
+        },
+        {
+          "text": "melody,",
+          "start": 59.14,
+          "end": 60.32
+        }
+      ]
+    },
+    {
+      "text": "Look what life has given you and me.",
+      "start": 60.4,
+      "end": 63.74,
+      "words": [
+        {
+          "text": "Look",
+          "start": 60.4,
+          "end": 60.5
+        },
+        {
+          "text": "what",
+          "start": 60.5,
+          "end": 60.68
+        },
+        {
+          "text": "life",
+          "start": 60.68,
+          "end": 61.12
+        },
+        {
+          "text": "has",
+          "start": 61.12,
+          "end": 61.64
+        },
+        {
+          "text": "given",
+          "start": 61.64,
+          "end": 62.16
+        },
+        {
+          "text": "you",
+          "start": 62.16,
+          "end": 62.74
+        },
+        {
+          "text": "and",
+          "start": 62.74,
+          "end": 63.16
+        },
+        {
+          "text": "me.",
+          "start": 63.16,
+          "end": 63.74
+        }
+      ]
+    },
+    {
+      "text": "From distant shores to Christmas snow,",
+      "start": 63.74,
+      "end": 67.56,
+      "words": [
+        {
+          "text": "From",
+          "start": 63.74,
+          "end": 64.04
+        },
+        {
+          "text": "distant",
+          "start": 64.04,
+          "end": 64.68
+        },
+        {
+          "text": "shores",
+          "start": 64.68,
+          "end": 65.34
+        },
+        {
+          "text": "to",
+          "start": 65.34,
+          "end": 65.72
+        },
+        {
+          "text": "Christmas",
+          "start": 65.72,
+          "end": 66.34
+        },
+        {
+          "text": "snow,",
+          "start": 66.34,
+          "end": 67.56
+        }
+      ]
+    },
+    {
+      "text": "Hand in hand, wherever we go.",
+      "start": 67.94,
+      "end": 70.5,
+      "words": [
+        {
+          "text": "Hand",
+          "start": 67.94,
+          "end": 68.0
+        },
+        {
+          "text": "in",
+          "start": 68.0,
+          "end": 68.28
+        },
+        {
+          "text": "hand,",
+          "start": 68.28,
+          "end": 68.82
+        },
+        {
+          "text": "wherever",
+          "start": 68.82,
+          "end": 69.36
+        },
+        {
+          "text": "we",
+          "start": 69.36,
+          "end": 69.98
+        },
+        {
+          "text": "go.",
+          "start": 69.98,
+          "end": 70.5
+        }
+      ]
+    },
+    {
+      "text": "Two hearts, one road, a love of our own,",
+      "start": 70.52,
+      "end": 73.7,
+      "words": [
+        {
+          "text": "Two",
+          "start": 70.52,
+          "end": 70.68
+        },
+        {
+          "text": "hearts,",
+          "start": 70.68,
+          "end": 71.4
+        },
+        {
+          "text": "one",
+          "start": 71.4,
+          "end": 71.68
+        },
+        {
+          "text": "road,",
+          "start": 71.68,
+          "end": 72.54
+        },
+        {
+          "text": "a",
+          "start": 72.54,
+          "end": 72.74
+        },
+        {
+          "text": "love",
+          "start": 72.74,
+          "end": 73.0
+        },
+        {
+          "text": "of",
+          "start": 73.0,
+          "end": 73.16
+        },
+        {
+          "text": "our",
+          "start": 73.16,
+          "end": 73.4
+        },
+        {
+          "text": "own,",
+          "start": 73.4,
+          "end": 73.7
+        }
+      ]
+    },
+    {
+      "text": "With you beside me, I'm already home.",
+      "start": 73.96,
+      "end": 77.4,
+      "words": [
+        {
+          "text": "With",
+          "start": 73.96,
+          "end": 73.98
+        },
+        {
+          "text": "you",
+          "start": 73.98,
+          "end": 74.2
+        },
+        {
+          "text": "beside",
+          "start": 74.2,
+          "end": 74.58
+        },
+        {
+          "text": "me,",
+          "start": 74.58,
+          "end": 75.18
+        },
+        {
+          "text": "I'm",
+          "start": 75.7,
+          "end": 75.8
+        },
+        {
+          "text": "already",
+          "start": 75.8,
+          "end": 76.5
+        },
+        {
+          "text": "home.",
+          "start": 76.5,
+          "end": 77.4
+        }
+      ]
+    },
+    {
+      "text": "And if I had to start again,",
+      "start": 77.42,
+      "end": 80.58,
+      "words": [
+        {
+          "text": "And",
+          "start": 77.42,
+          "end": 77.42
+        },
+        {
+          "text": "if",
+          "start": 77.42,
+          "end": 77.62
+        },
+        {
+          "text": "I",
+          "start": 77.62,
+          "end": 77.84
+        },
+        {
+          "text": "had",
+          "start": 77.84,
+          "end": 78.14
+        },
+        {
+          "text": "to",
+          "start": 78.14,
+          "end": 78.4
+        },
+        {
+          "text": "start",
+          "start": 78.4,
+          "end": 79.0
+        },
+        {
+          "text": "again,",
+          "start": 79.0,
+          "end": 80.58
+        }
+      ]
+    },
+    {
+      "text": "I'd cross those oceans just the same.",
+      "start": 80.64,
+      "end": 85.68,
+      "words": [
+        {
+          "text": "I'd",
+          "start": 80.64,
+          "end": 80.72
+        },
+        {
+          "text": "cross",
+          "start": 80.72,
+          "end": 80.98
+        },
+        {
+          "text": "those",
+          "start": 80.98,
+          "end": 81.42
+        },
+        {
+          "text": "oceans",
+          "start": 81.42,
+          "end": 82.08
+        },
+        {
+          "text": "just",
+          "start": 82.08,
+          "end": 83.86
+        },
+        {
+          "text": "the",
+          "start": 83.86,
+          "end": 84.32
+        },
+        {
+          "text": "same.",
+          "start": 84.32,
+          "end": 85.68
+        }
+      ]
+    },
+    {
+      "text": "Beyond the lights and Christmas trees,",
+      "start": 88.24,
+      "end": 90.92,
+      "words": [
+        {
+          "text": "Beyond",
+          "start": 88.24,
+          "end": 88.54
+        },
+        {
+          "text": "the",
+          "start": 88.54,
+          "end": 88.8
+        },
+        {
+          "text": "lights",
+          "start": 88.8,
+          "end": 89.06
+        },
+        {
+          "text": "and",
+          "start": 89.06,
+          "end": 89.5
+        },
+        {
+          "text": "Christmas",
+          "start": 89.5,
+          "end": 89.98
+        },
+        {
+          "text": "trees,",
+          "start": 89.98,
+          "end": 90.92
+        }
+      ]
+    },
+    {
+      "text": "There's a story you hold dear,",
+      "start": 91.08,
+      "end": 94.92,
+      "words": [
+        {
+          "text": "There's",
+          "start": 91.08,
+          "end": 91.16
+        },
+        {
+          "text": "a",
+          "start": 91.16,
+          "end": 91.46
+        },
+        {
+          "text": "story",
+          "start": 91.46,
+          "end": 91.8
+        },
+        {
+          "text": "you",
+          "start": 91.8,
+          "end": 92.2
+        },
+        {
+          "text": "hold",
+          "start": 92.2,
+          "end": 92.68
+        },
+        {
+          "text": "dear,",
+          "start": 92.68,
+          "end": 94.92
+        }
+      ]
+    },
+    {
+      "text": "Of Mother Mary holding Jesus,",
+      "start": 95.0,
+      "end": 97.82,
+      "words": [
+        {
+          "text": "Of",
+          "start": 95.0,
+          "end": 95.16
+        },
+        {
+          "text": "Mother",
+          "start": 95.16,
+          "end": 95.32
+        },
+        {
+          "text": "Mary",
+          "start": 95.32,
+          "end": 95.94
+        },
+        {
+          "text": "holding",
+          "start": 95.94,
+          "end": 96.76
+        },
+        {
+          "text": "Jesus,",
+          "start": 96.76,
+          "end": 97.82
+        }
+      ]
+    },
+    {
+      "text": "And the hope we celebrate each year.",
+      "start": 97.82,
+      "end": 101.42,
+      "words": [
+        {
+          "text": "And",
+          "start": 97.82,
+          "end": 97.88
+        },
+        {
+          "text": "the",
+          "start": 97.88,
+          "end": 98.06
+        },
+        {
+          "text": "hope",
+          "start": 98.06,
+          "end": 98.32
+        },
+        {
+          "text": "we",
+          "start": 98.32,
+          "end": 98.74
+        },
+        {
+          "text": "celebrate",
+          "start": 98.74,
+          "end": 99.78
+        },
+        {
+          "text": "each",
+          "start": 99.78,
+          "end": 100.34
+        },
+        {
+          "text": "year.",
+          "start": 100.34,
+          "end": 101.42
+        }
+      ]
+    },
+    {
+      "text": "I may not see through eyes of faith",
+      "start": 101.66,
+      "end": 104.12,
+      "words": [
+        {
+          "text": "I",
+          "start": 101.66,
+          "end": 101.86
+        },
+        {
+          "text": "may",
+          "start": 101.86,
+          "end": 102.02
+        },
+        {
+          "text": "not",
+          "start": 102.02,
+          "end": 102.2
+        },
+        {
+          "text": "see",
+          "start": 102.2,
+          "end": 102.54
+        },
+        {
+          "text": "through",
+          "start": 102.54,
+          "end": 102.92
+        },
+        {
+          "text": "eyes",
+          "start": 102.92,
+          "end": 103.46
+        },
+        {
+          "text": "of",
+          "start": 103.46,
+          "end": 103.76
+        },
+        {
+          "text": "faith",
+          "start": 103.76,
+          "end": 104.12
+        }
+      ]
+    },
+    {
+      "text": "The way you always do,",
+      "start": 104.44,
+      "end": 108.14,
+      "words": [
+        {
+          "text": "The",
+          "start": 104.44,
+          "end": 104.82
+        },
+        {
+          "text": "way",
+          "start": 104.82,
+          "end": 105.12
+        },
+        {
+          "text": "you",
+          "start": 105.24,
+          "end": 105.54
+        },
+        {
+          "text": "always",
+          "start": 105.54,
+          "end": 106.16
+        },
+        {
+          "text": "do,",
+          "start": 106.16,
+          "end": 108.14
+        }
+      ]
+    },
+    {
+      "text": "But when you pray for those you love,",
+      "start": 108.16,
+      "end": 111.08,
+      "words": [
+        {
+          "text": "But",
+          "start": 108.16,
+          "end": 108.16
+        },
+        {
+          "text": "when",
+          "start": 108.16,
+          "end": 108.46
+        },
+        {
+          "text": "you",
+          "start": 108.46,
+          "end": 108.72
+        },
+        {
+          "text": "pray",
+          "start": 108.72,
+          "end": 109.22
+        },
+        {
+          "text": "for",
+          "start": 109.22,
+          "end": 109.68
+        },
+        {
+          "text": "those",
+          "start": 109.68,
+          "end": 110.16
+        },
+        {
+          "text": "you",
+          "start": 110.16,
+          "end": 110.52
+        },
+        {
+          "text": "love,",
+          "start": 110.52,
+          "end": 111.08
+        }
+      ]
+    },
+    {
+      "text": "I see that love in you.",
+      "start": 111.32,
+      "end": 114.36,
+      "words": [
+        {
+          "text": "I",
+          "start": 111.32,
+          "end": 111.32
+        },
+        {
+          "text": "see",
+          "start": 111.32,
+          "end": 111.82
+        },
+        {
+          "text": "that",
+          "start": 111.82,
+          "end": 112.14
+        },
+        {
+          "text": "love",
+          "start": 112.14,
+          "end": 112.7
+        },
+        {
+          "text": "in",
+          "start": 112.7,
+          "end": 113.1
+        },
+        {
+          "text": "you.",
+          "start": 113.1,
+          "end": 114.36
+        }
+      ]
+    },
+    {
+      "text": "And if heaven grants a Christmas wish,",
+      "start": 114.54,
+      "end": 117.88,
+      "words": [
+        {
+          "text": "And",
+          "start": 114.54,
+          "end": 114.6
+        },
+        {
+          "text": "if",
+          "start": 114.6,
+          "end": 114.88
+        },
+        {
+          "text": "heaven",
+          "start": 114.88,
+          "end": 115.4
+        },
+        {
+          "text": "grants",
+          "start": 115.4,
+          "end": 116.28
+        },
+        {
+          "text": "a",
+          "start": 116.28,
+          "end": 116.6
+        },
+        {
+          "text": "Christmas",
+          "start": 116.6,
+          "end": 117.0
+        },
+        {
+          "text": "wish,",
+          "start": 117.0,
+          "end": 117.88
+        }
+      ]
+    },
+    {
+      "text": "There's only one I'd make today:",
+      "start": 117.9,
+      "end": 121.16,
+      "words": [
+        {
+          "text": "There's",
+          "start": 117.9,
+          "end": 118.02
+        },
+        {
+          "text": "only",
+          "start": 118.02,
+          "end": 118.3
+        },
+        {
+          "text": "one",
+          "start": 118.3,
+          "end": 118.64
+        },
+        {
+          "text": "I'd",
+          "start": 118.64,
+          "end": 119.14
+        },
+        {
+          "text": "make",
+          "start": 119.14,
+          "end": 119.44
+        },
+        {
+          "text": "today:",
+          "start": 119.44,
+          "end": 121.16
+        }
+      ]
+    },
+    {
+      "text": "May Christ watch over those we love,",
+      "start": 121.34,
+      "end": 124.54,
+      "words": [
+        {
+          "text": "May",
+          "start": 121.34,
+          "end": 121.58
+        },
+        {
+          "text": "Christ",
+          "start": 121.58,
+          "end": 122.0
+        },
+        {
+          "text": "watch",
+          "start": 122.0,
+          "end": 122.42
+        },
+        {
+          "text": "over",
+          "start": 122.42,
+          "end": 123.06
+        },
+        {
+          "text": "those",
+          "start": 123.06,
+          "end": 123.66
+        },
+        {
+          "text": "we",
+          "start": 123.66,
+          "end": 124.06
+        },
+        {
+          "text": "love,",
+          "start": 124.06,
+          "end": 124.54
+        }
+      ]
+    },
+    {
+      "text": "And guide us on our way.",
+      "start": 124.96,
+      "end": 127.86,
+      "words": [
+        {
+          "text": "And",
+          "start": 124.96,
+          "end": 125.06
+        },
+        {
+          "text": "guide",
+          "start": 125.06,
+          "end": 125.48
+        },
+        {
+          "text": "us",
+          "start": 125.48,
+          "end": 125.84
+        },
+        {
+          "text": "on",
+          "start": 125.84,
+          "end": 126.3
+        },
+        {
+          "text": "our",
+          "start": 126.3,
+          "end": 126.6
+        },
+        {
+          "text": "way.",
+          "start": 126.6,
+          "end": 127.86
+        }
+      ]
+    },
+    {
+      "text": "Two worlds, one home, one melody,",
+      "start": 128.16,
+      "end": 131.32,
+      "words": [
+        {
+          "text": "Two",
+          "start": 128.16,
+          "end": 128.32
+        },
+        {
+          "text": "worlds,",
+          "start": 128.32,
+          "end": 128.88
+        },
+        {
+          "text": "one",
+          "start": 128.88,
+          "end": 129.18
+        },
+        {
+          "text": "home,",
+          "start": 129.18,
+          "end": 129.88
+        },
+        {
+          "text": "one",
+          "start": 129.88,
+          "end": 130.14
+        },
+        {
+          "text": "melody,",
+          "start": 130.14,
+          "end": 131.32
+        }
+      ]
+    },
+    {
+      "text": "Look what life has given you and me.",
+      "start": 131.42,
+      "end": 134.68,
+      "words": [
+        {
+          "text": "Look",
+          "start": 131.42,
+          "end": 131.52
+        },
+        {
+          "text": "what",
+          "start": 131.52,
+          "end": 131.72
+        },
+        {
+          "text": "life",
+          "start": 131.72,
+          "end": 132.16
+        },
+        {
+          "text": "has",
+          "start": 132.16,
+          "end": 132.66
+        },
+        {
+          "text": "given",
+          "start": 132.66,
+          "end": 133.18
+        },
+        {
+          "text": "you",
+          "start": 133.18,
+          "end": 133.7
+        },
+        {
+          "text": "and",
+          "start": 133.7,
+          "end": 134.18
+        },
+        {
+          "text": "me.",
+          "start": 134.18,
+          "end": 134.68
+        }
+      ]
+    },
+    {
+      "text": "From distant shores to Christmas snow,",
+      "start": 134.72,
+      "end": 138.78,
+      "words": [
+        {
+          "text": "From",
+          "start": 134.72,
+          "end": 134.98
+        },
+        {
+          "text": "distant",
+          "start": 135.18,
+          "end": 135.72
+        },
+        {
+          "text": "shores",
+          "start": 135.72,
+          "end": 136.32
+        },
+        {
+          "text": "to",
+          "start": 136.32,
+          "end": 136.74
+        },
+        {
+          "text": "Christmas",
+          "start": 136.74,
+          "end": 137.36
+        },
+        {
+          "text": "snow,",
+          "start": 137.36,
+          "end": 138.78
+        }
+      ]
+    },
+    {
+      "text": "Hand in hand, wherever we go.",
+      "start": 139.04,
+      "end": 141.56,
+      "words": [
+        {
+          "text": "Hand",
+          "start": 139.04,
+          "end": 139.04
+        },
+        {
+          "text": "in",
+          "start": 139.04,
+          "end": 139.32
+        },
+        {
+          "text": "hand,",
+          "start": 139.32,
+          "end": 139.9
+        },
+        {
+          "text": "wherever",
+          "start": 139.9,
+          "end": 140.36
+        },
+        {
+          "text": "we",
+          "start": 140.36,
+          "end": 141.0
+        },
+        {
+          "text": "go.",
+          "start": 141.0,
+          "end": 141.56
+        }
+      ]
+    },
+    {
+      "text": "Two hearts, one road, a love of our own,",
+      "start": 141.56,
+      "end": 144.74,
+      "words": [
+        {
+          "text": "Two",
+          "start": 141.56,
+          "end": 141.76
+        },
+        {
+          "text": "hearts,",
+          "start": 141.76,
+          "end": 142.44
+        },
+        {
+          "text": "one",
+          "start": 142.44,
+          "end": 142.74
+        },
+        {
+          "text": "road,",
+          "start": 142.74,
+          "end": 143.62
+        },
+        {
+          "text": "a",
+          "start": 143.62,
+          "end": 143.76
+        },
+        {
+          "text": "love",
+          "start": 143.76,
+          "end": 144.02
+        },
+        {
+          "text": "of",
+          "start": 144.02,
+          "end": 144.2
+        },
+        {
+          "text": "our",
+          "start": 144.2,
+          "end": 144.42
+        },
+        {
+          "text": "own,",
+          "start": 144.42,
+          "end": 144.74
+        }
+      ]
+    },
+    {
+      "text": "With you beside me, I'm already home.",
+      "start": 144.96,
+      "end": 148.38,
+      "words": [
+        {
+          "text": "With",
+          "start": 144.96,
+          "end": 145.0
+        },
+        {
+          "text": "you",
+          "start": 145.0,
+          "end": 145.24
+        },
+        {
+          "text": "beside",
+          "start": 145.24,
+          "end": 145.68
+        },
+        {
+          "text": "me,",
+          "start": 145.68,
+          "end": 146.38
+        },
+        {
+          "text": "I'm",
+          "start": 146.38,
+          "end": 146.86
+        },
+        {
+          "text": "already",
+          "start": 146.86,
+          "end": 147.6
+        },
+        {
+          "text": "home.",
+          "start": 147.6,
+          "end": 148.38
+        }
+      ]
+    },
+    {
+      "text": "And if I had to start again,",
+      "start": 148.38,
+      "end": 151.28,
+      "words": [
+        {
+          "text": "And",
+          "start": 148.38,
+          "end": 148.46
+        },
+        {
+          "text": "if",
+          "start": 148.46,
+          "end": 148.68
+        },
+        {
+          "text": "I",
+          "start": 148.68,
+          "end": 148.86
+        },
+        {
+          "text": "had",
+          "start": 148.86,
+          "end": 149.16
+        },
+        {
+          "text": "to",
+          "start": 149.16,
+          "end": 149.44
+        },
+        {
+          "text": "start",
+          "start": 149.44,
+          "end": 150.08
+        },
+        {
+          "text": "again,",
+          "start": 150.08,
+          "end": 151.28
+        }
+      ]
+    },
+    {
+      "text": "I'd cross those oceans just the same.",
+      "start": 151.28,
+      "end": 156.6,
+      "words": [
+        {
+          "text": "I'd",
+          "start": 151.28,
+          "end": 151.74
+        },
+        {
+          "text": "cross",
+          "start": 151.74,
+          "end": 152.04
+        },
+        {
+          "text": "those",
+          "start": 152.04,
+          "end": 152.46
+        },
+        {
+          "text": "oceans",
+          "start": 152.46,
+          "end": 153.26
+        },
+        {
+          "text": "just",
+          "start": 153.26,
+          "end": 154.98
+        },
+        {
+          "text": "the",
+          "start": 154.98,
+          "end": 155.38
+        },
+        {
+          "text": "same.",
+          "start": 155.38,
+          "end": 156.6
+        }
+      ]
+    },
+    {
+      "text": "You fill our house with songs and spices,",
+      "start": 157.34,
+      "end": 162.12,
+      "words": [
+        {
+          "text": "You",
+          "start": 157.34,
+          "end": 159.3
+        },
+        {
+          "text": "fill",
+          "start": 159.3,
+          "end": 159.56
+        },
+        {
+          "text": "our",
+          "start": 159.56,
+          "end": 159.78
+        },
+        {
+          "text": "house",
+          "start": 159.78,
+          "end": 160.1
+        },
+        {
+          "text": "with",
+          "start": 160.1,
+          "end": 160.38
+        },
+        {
+          "text": "songs",
+          "start": 160.38,
+          "end": 160.94
+        },
+        {
+          "text": "and",
+          "start": 160.94,
+          "end": 161.3
+        },
+        {
+          "text": "spices,",
+          "start": 161.3,
+          "end": 162.12
+        }
+      ]
+    },
+    {
+      "text": "Dancing in the kitchen every night,",
+      "start": 162.14,
+      "end": 164.24,
+      "words": [
+        {
+          "text": "Dancing",
+          "start": 162.14,
+          "end": 162.3
+        },
+        {
+          "text": "in",
+          "start": 162.3,
+          "end": 162.72
+        },
+        {
+          "text": "the",
+          "start": 162.72,
+          "end": 162.98
+        },
+        {
+          "text": "kitchen",
+          "start": 162.98,
+          "end": 163.32
+        },
+        {
+          "text": "every",
+          "start": 163.32,
+          "end": 163.9
+        },
+        {
+          "text": "night,",
+          "start": 163.9,
+          "end": 164.24
+        }
+      ]
+    },
+    {
+      "text": "And whenever we have an argument,",
+      "start": 165.74,
+      "end": 169.0,
+      "words": [
+        {
+          "text": "And",
+          "start": 165.74,
+          "end": 166.18
+        },
+        {
+          "text": "whenever",
+          "start": 166.18,
+          "end": 166.62
+        },
+        {
+          "text": "we",
+          "start": 166.62,
+          "end": 167.12
+        },
+        {
+          "text": "have",
+          "start": 167.12,
+          "end": 167.8
+        },
+        {
+          "text": "an",
+          "start": 167.8,
+          "end": 168.16
+        },
+        {
+          "text": "argument,",
+          "start": 168.16,
+          "end": 169.0
+        }
+      ]
+    },
+    {
+      "text": "We both know who's supposed to be right.",
+      "start": 169.08,
+      "end": 172.6,
+      "words": [
+        {
+          "text": "We",
+          "start": 169.08,
+          "end": 169.08
+        },
+        {
+          "text": "both",
+          "start": 169.08,
+          "end": 169.38
+        },
+        {
+          "text": "know",
+          "start": 169.38,
+          "end": 169.84
+        },
+        {
+          "text": "who's",
+          "start": 169.84,
+          "end": 170.4
+        },
+        {
+          "text": "supposed",
+          "start": 170.4,
+          "end": 170.84
+        },
+        {
+          "text": "to",
+          "start": 170.84,
+          "end": 171.26
+        },
+        {
+          "text": "be",
+          "start": 171.26,
+          "end": 171.44
+        },
+        {
+          "text": "right.",
+          "start": 171.44,
+          "end": 172.6
+        }
+      ]
+    },
+    {
+      "text": "Those stuffed cabbage rolls I love,",
+      "start": 172.6,
+      "end": 175.38,
+      "words": [
+        {
+          "text": "Those",
+          "start": 172.6,
+          "end": 173.0
+        },
+        {
+          "text": "stuffed",
+          "start": 173.0,
+          "end": 173.42
+        },
+        {
+          "text": "cabbage",
+          "start": 173.42,
+          "end": 174.02
+        },
+        {
+          "text": "rolls",
+          "start": 174.02,
+          "end": 174.42
+        },
+        {
+          "text": "I",
+          "start": 174.42,
+          "end": 174.78
+        },
+        {
+          "text": "love,",
+          "start": 174.78,
+          "end": 175.38
+        }
+      ]
+    },
+    {
+      "text": "And chocolate trifle, rich and sweet,",
+      "start": 175.46,
+      "end": 178.28,
+      "words": [
+        {
+          "text": "And",
+          "start": 175.46,
+          "end": 175.5
+        },
+        {
+          "text": "chocolate",
+          "start": 175.5,
+          "end": 176.1
+        },
+        {
+          "text": "trifle,",
+          "start": 176.1,
+          "end": 176.62
+        },
+        {
+          "text": "rich",
+          "start": 176.62,
+          "end": 177.12
+        },
+        {
+          "text": "and",
+          "start": 177.12,
+          "end": 177.38
+        },
+        {
+          "text": "sweet,",
+          "start": 177.38,
+          "end": 178.28
+        }
+      ]
+    },
+    {
+      "text": "Last Christmas I was out of luck,",
+      "start": 178.7,
+      "end": 181.92,
+      "words": [
+        {
+          "text": "Last",
+          "start": 178.7,
+          "end": 179.12
+        },
+        {
+          "text": "Christmas",
+          "start": 179.12,
+          "end": 179.86
+        },
+        {
+          "text": "I",
+          "start": 179.86,
+          "end": 180.5
+        },
+        {
+          "text": "was",
+          "start": 180.5,
+          "end": 180.86
+        },
+        {
+          "text": "out",
+          "start": 180.86,
+          "end": 181.3
+        },
+        {
+          "text": "of",
+          "start": 181.3,
+          "end": 181.56
+        },
+        {
+          "text": "luck,",
+          "start": 181.56,
+          "end": 181.92
+        }
+      ]
+    },
+    {
+      "text": "But maybe this year I'll get my treat!",
+      "start": 182.08,
+      "end": 185.6,
+      "words": [
+        {
+          "text": "But",
+          "start": 182.08,
+          "end": 182.22
+        },
+        {
+          "text": "maybe",
+          "start": 182.22,
+          "end": 182.48
+        },
+        {
+          "text": "this",
+          "start": 182.48,
+          "end": 182.92
+        },
+        {
+          "text": "year",
+          "start": 182.92,
+          "end": 183.34
+        },
+        {
+          "text": "I'll",
+          "start": 183.34,
+          "end": 183.7
+        },
+        {
+          "text": "get",
+          "start": 183.7,
+          "end": 183.92
+        },
+        {
+          "text": "my",
+          "start": 183.92,
+          "end": 184.32
+        },
+        {
+          "text": "treat!",
+          "start": 184.32,
+          "end": 185.6
+        }
+      ]
+    },
+    {
+      "text": "When Lee Min Ho is on the screen,",
+      "start": 185.9,
+      "end": 189.06,
+      "words": [
+        {
+          "text": "When",
+          "start": 185.9,
+          "end": 186.04
+        },
+        {
+          "text": "Lee",
+          "start": 186.04,
+          "end": 186.32
+        },
+        {
+          "text": "Min",
+          "start": 186.32,
+          "end": 186.58
+        },
+        {
+          "text": "Ho",
+          "start": 186.58,
+          "end": 186.98
+        },
+        {
+          "text": "is",
+          "start": 186.98,
+          "end": 187.76
+        },
+        {
+          "text": "on",
+          "start": 187.76,
+          "end": 188.02
+        },
+        {
+          "text": "the",
+          "start": 188.02,
+          "end": 188.28
+        },
+        {
+          "text": "screen,",
+          "start": 188.28,
+          "end": 189.06
+        }
+      ]
+    },
+    {
+      "text": "You're seventeen again,",
+      "start": 189.06,
+      "end": 191.46,
+      "words": [
+        {
+          "text": "You're",
+          "start": 189.06,
+          "end": 189.28
+        },
+        {
+          "text": "seventeen",
+          "start": 189.28,
+          "end": 190.04
+        },
+        {
+          "text": "again,",
+          "start": 190.04,
+          "end": 191.46
+        }
+      ]
+    },
+    {
+      "text": "I called him Jackie Chan from Temu,",
+      "start": 192.08,
+      "end": 195.68,
+      "words": [
+        {
+          "text": "I",
+          "start": 192.08,
+          "end": 192.38
+        },
+        {
+          "text": "called",
+          "start": 192.38,
+          "end": 192.64
+        },
+        {
+          "text": "him",
+          "start": 192.64,
+          "end": 192.84
+        },
+        {
+          "text": "Jackie",
+          "start": 192.84,
+          "end": 193.2
+        },
+        {
+          "text": "Chan",
+          "start": 193.2,
+          "end": 194.08
+        },
+        {
+          "text": "from",
+          "start": 194.26,
+          "end": 194.58
+        },
+        {
+          "text": "Temu,",
+          "start": 194.58,
+          "end": 195.68
+        }
+      ]
+    },
+    {
+      "text": "And trouble was all I seemed to gain!",
+      "start": 195.76,
+      "end": 198.76,
+      "words": [
+        {
+          "text": "And",
+          "start": 195.76,
+          "end": 195.76
+        },
+        {
+          "text": "trouble",
+          "start": 195.76,
+          "end": 195.98
+        },
+        {
+          "text": "was",
+          "start": 195.98,
+          "end": 196.24
+        },
+        {
+          "text": "all",
+          "start": 196.24,
+          "end": 196.6
+        },
+        {
+          "text": "I",
+          "start": 196.6,
+          "end": 196.94
+        },
+        {
+          "text": "seemed",
+          "start": 196.94,
+          "end": 197.38
+        },
+        {
+          "text": "to",
+          "start": 197.38,
+          "end": 197.7
+        },
+        {
+          "text": "gain!",
+          "start": 197.7,
+          "end": 198.76
+        }
+      ]
+    },
+    {
+      "text": "But when I choose the evening movie,",
+      "start": 198.84,
+      "end": 202.0,
+      "words": [
+        {
+          "text": "But",
+          "start": 198.84,
+          "end": 198.84
+        },
+        {
+          "text": "when",
+          "start": 198.84,
+          "end": 199.2
+        },
+        {
+          "text": "I",
+          "start": 199.2,
+          "end": 199.48
+        },
+        {
+          "text": "choose",
+          "start": 199.48,
+          "end": 200.08
+        },
+        {
+          "text": "the",
+          "start": 200.08,
+          "end": 200.52
+        },
+        {
+          "text": "evening",
+          "start": 200.52,
+          "end": 200.9
+        },
+        {
+          "text": "movie,",
+          "start": 200.9,
+          "end": 202.0
+        }
+      ]
+    },
+    {
+      "text": "An hour is all you ever see,",
+      "start": 202.18,
+      "end": 205.36,
+      "words": [
+        {
+          "text": "An",
+          "start": 202.18,
+          "end": 202.22
+        },
+        {
+          "text": "hour",
+          "start": 202.22,
+          "end": 202.46
+        },
+        {
+          "text": "is",
+          "start": 202.46,
+          "end": 202.88
+        },
+        {
+          "text": "all",
+          "start": 202.88,
+          "end": 203.52
+        },
+        {
+          "text": "you",
+          "start": 203.52,
+          "end": 203.92
+        },
+        {
+          "text": "ever",
+          "start": 203.92,
+          "end": 204.3
+        },
+        {
+          "text": "see,",
+          "start": 204.3,
+          "end": 205.36
+        }
+      ]
+    },
+    {
+      "text": "And though you'll never know the ending,",
+      "start": 205.74,
+      "end": 209.04,
+      "words": [
+        {
+          "text": "And",
+          "start": 205.74,
+          "end": 205.96
+        },
+        {
+          "text": "though",
+          "start": 205.96,
+          "end": 206.16
+        },
+        {
+          "text": "you'll",
+          "start": 206.16,
+          "end": 206.42
+        },
+        {
+          "text": "never",
+          "start": 206.42,
+          "end": 206.84
+        },
+        {
+          "text": "know",
+          "start": 206.84,
+          "end": 207.4
+        },
+        {
+          "text": "the",
+          "start": 207.4,
+          "end": 207.9
+        },
+        {
+          "text": "ending,",
+          "start": 207.9,
+          "end": 209.04
+        }
+      ]
+    },
+    {
+      "text": "I love you sleeping next to me.",
+      "start": 209.16,
+      "end": 212.62,
+      "words": [
+        {
+          "text": "I",
+          "start": 209.16,
+          "end": 209.36
+        },
+        {
+          "text": "love",
+          "start": 209.36,
+          "end": 209.56
+        },
+        {
+          "text": "you",
+          "start": 209.56,
+          "end": 209.86
+        },
+        {
+          "text": "sleeping",
+          "start": 209.86,
+          "end": 210.54
+        },
+        {
+          "text": "next",
+          "start": 210.54,
+          "end": 210.94
+        },
+        {
+          "text": "to",
+          "start": 210.94,
+          "end": 211.26
+        },
+        {
+          "text": "me.",
+          "start": 211.26,
+          "end": 212.62
+        }
+      ]
+    },
+    {
+      "text": "Soon we'll have another doorway,",
+      "start": 213.2,
+      "end": 216.2,
+      "words": [
+        {
+          "text": "Soon",
+          "start": 213.2,
+          "end": 213.36
+        },
+        {
+          "text": "we'll",
+          "start": 213.36,
+          "end": 214.02
+        },
+        {
+          "text": "have",
+          "start": 214.02,
+          "end": 214.6
+        },
+        {
+          "text": "another",
+          "start": 214.6,
+          "end": 215.24
+        },
+        {
+          "text": "doorway,",
+          "start": 215.24,
+          "end": 216.2
+        }
+      ]
+    },
+    {
+      "text": "Another place to call our own,",
+      "start": 216.34,
+      "end": 219.08,
+      "words": [
+        {
+          "text": "Another",
+          "start": 216.34,
+          "end": 216.42
+        },
+        {
+          "text": "place",
+          "start": 216.42,
+          "end": 216.82
+        },
+        {
+          "text": "to",
+          "start": 216.82,
+          "end": 217.2
+        },
+        {
+          "text": "call",
+          "start": 217.2,
+          "end": 217.62
+        },
+        {
+          "text": "our",
+          "start": 217.62,
+          "end": 218.04
+        },
+        {
+          "text": "own,",
+          "start": 218.04,
+          "end": 219.08
+        }
+      ]
+    },
+    {
+      "text": "New memories around the corner,",
+      "start": 219.96,
+      "end": 222.92,
+      "words": [
+        {
+          "text": "New",
+          "start": 219.96,
+          "end": 220.32
+        },
+        {
+          "text": "memories",
+          "start": 220.32,
+          "end": 221.06
+        },
+        {
+          "text": "around",
+          "start": 221.06,
+          "end": 222.06
+        },
+        {
+          "text": "the",
+          "start": 222.06,
+          "end": 222.4
+        },
+        {
+          "text": "corner,",
+          "start": 222.4,
+          "end": 222.92
+        }
+      ]
+    },
+    {
+      "text": "New flowers waiting to be grown.",
+      "start": 222.92,
+      "end": 226.4,
+      "words": [
+        {
+          "text": "New",
+          "start": 222.92,
+          "end": 223.26
+        },
+        {
+          "text": "flowers",
+          "start": 223.26,
+          "end": 223.88
+        },
+        {
+          "text": "waiting",
+          "start": 223.94,
+          "end": 224.3
+        },
+        {
+          "text": "to",
+          "start": 224.3,
+          "end": 224.76
+        },
+        {
+          "text": "be",
+          "start": 224.76,
+          "end": 224.96
+        },
+        {
+          "text": "grown.",
+          "start": 224.96,
+          "end": 226.4
+        }
+      ]
+    },
+    {
+      "text": "Let tomorrow bring its surprises,",
+      "start": 226.48,
+      "end": 229.4,
+      "words": [
+        {
+          "text": "Let",
+          "start": 226.48,
+          "end": 226.48
+        },
+        {
+          "text": "tomorrow",
+          "start": 226.48,
+          "end": 227.1
+        },
+        {
+          "text": "bring",
+          "start": 227.1,
+          "end": 227.94
+        },
+        {
+          "text": "its",
+          "start": 227.94,
+          "end": 228.18
+        },
+        {
+          "text": "surprises,",
+          "start": 228.18,
+          "end": 229.4
+        }
+      ]
+    },
+    {
+      "text": "There's so much we've yet to see,",
+      "start": 229.5,
+      "end": 232.46,
+      "words": [
+        {
+          "text": "There's",
+          "start": 229.5,
+          "end": 229.68
+        },
+        {
+          "text": "so",
+          "start": 229.68,
+          "end": 230.04
+        },
+        {
+          "text": "much",
+          "start": 230.04,
+          "end": 230.42
+        },
+        {
+          "text": "we've",
+          "start": 230.42,
+          "end": 231.04
+        },
+        {
+          "text": "yet",
+          "start": 231.04,
+          "end": 231.32
+        },
+        {
+          "text": "to",
+          "start": 231.32,
+          "end": 231.7
+        },
+        {
+          "text": "see,",
+          "start": 231.7,
+          "end": 232.46
+        }
+      ]
+    },
+    {
+      "text": "Whatever life may have in store,",
+      "start": 233.1,
+      "end": 236.02,
+      "words": [
+        {
+          "text": "Whatever",
+          "start": 233.1,
+          "end": 233.46
+        },
+        {
+          "text": "life",
+          "start": 233.46,
+          "end": 233.96
+        },
+        {
+          "text": "may",
+          "start": 233.96,
+          "end": 234.4
+        },
+        {
+          "text": "have",
+          "start": 234.4,
+          "end": 234.84
+        },
+        {
+          "text": "in",
+          "start": 234.84,
+          "end": 235.1
+        },
+        {
+          "text": "store,",
+          "start": 235.1,
+          "end": 236.02
+        }
+      ]
+    },
+    {
+      "text": "Just keep on dancing here with me.",
+      "start": 236.08,
+      "end": 240.14,
+      "words": [
+        {
+          "text": "Just",
+          "start": 236.08,
+          "end": 236.32
+        },
+        {
+          "text": "keep",
+          "start": 236.32,
+          "end": 236.64
+        },
+        {
+          "text": "on",
+          "start": 236.64,
+          "end": 236.96
+        },
+        {
+          "text": "dancing",
+          "start": 236.96,
+          "end": 237.56
+        },
+        {
+          "text": "here",
+          "start": 237.56,
+          "end": 238.3
+        },
+        {
+          "text": "with",
+          "start": 238.3,
+          "end": 238.6
+        },
+        {
+          "text": "me.",
+          "start": 238.6,
+          "end": 240.14
+        }
+      ]
+    },
+    {
+      "text": "Two worlds, one home, one melody,",
+      "start": 243.48,
+      "end": 246.82,
+      "words": [
+        {
+          "text": "Two",
+          "start": 243.48,
+          "end": 243.76
+        },
+        {
+          "text": "worlds,",
+          "start": 243.76,
+          "end": 244.48
+        },
+        {
+          "text": "one",
+          "start": 244.48,
+          "end": 244.64
+        },
+        {
+          "text": "home,",
+          "start": 244.64,
+          "end": 245.4
+        },
+        {
+          "text": "one",
+          "start": 245.4,
+          "end": 245.54
+        },
+        {
+          "text": "melody,",
+          "start": 245.54,
+          "end": 246.82
+        }
+      ]
+    },
+    {
+      "text": "Yollanda, sing this song with me!",
+      "start": 247.08,
+      "end": 250.08,
+      "words": [
+        {
+          "text": "Yollanda,",
+          "start": 247.08,
+          "end": 247.6
+        },
+        {
+          "text": "sing",
+          "start": 247.6,
+          "end": 248.0
+        },
+        {
+          "text": "this",
+          "start": 248.0,
+          "end": 248.3
+        },
+        {
+          "text": "song",
+          "start": 248.3,
+          "end": 248.72
+        },
+        {
+          "text": "with",
+          "start": 248.72,
+          "end": 248.98
+        },
+        {
+          "text": "me!",
+          "start": 248.98,
+          "end": 250.08
+        }
+      ]
+    },
+    {
+      "text": "From distant shores to Christmas snow,",
+      "start": 250.18,
+      "end": 253.52,
+      "words": [
+        {
+          "text": "From",
+          "start": 250.18,
+          "end": 250.6
+        },
+        {
+          "text": "distant",
+          "start": 250.6,
+          "end": 251.2
+        },
+        {
+          "text": "shores",
+          "start": 251.2,
+          "end": 251.78
+        },
+        {
+          "text": "to",
+          "start": 251.78,
+          "end": 252.2
+        },
+        {
+          "text": "Christmas",
+          "start": 252.2,
+          "end": 252.84
+        },
+        {
+          "text": "snow,",
+          "start": 252.84,
+          "end": 253.52
+        }
+      ]
+    },
+    {
+      "text": "Hand in hand, wherever we go.",
+      "start": 254.54,
+      "end": 257.02,
+      "words": [
+        {
+          "text": "Hand",
+          "start": 254.54,
+          "end": 254.54
+        },
+        {
+          "text": "in",
+          "start": 254.54,
+          "end": 254.82
+        },
+        {
+          "text": "hand,",
+          "start": 254.82,
+          "end": 255.44
+        },
+        {
+          "text": "wherever",
+          "start": 255.44,
+          "end": 255.8
+        },
+        {
+          "text": "we",
+          "start": 255.8,
+          "end": 256.5
+        },
+        {
+          "text": "go.",
+          "start": 256.5,
+          "end": 257.02
+        }
+      ]
+    },
+    {
+      "text": "Two hearts, one road, a love of our own,",
+      "start": 257.02,
+      "end": 260.38,
+      "words": [
+        {
+          "text": "Two",
+          "start": 257.02,
+          "end": 257.22
+        },
+        {
+          "text": "hearts,",
+          "start": 257.22,
+          "end": 257.9
+        },
+        {
+          "text": "one",
+          "start": 257.9,
+          "end": 258.2
+        },
+        {
+          "text": "road,",
+          "start": 258.2,
+          "end": 259.14
+        },
+        {
+          "text": "a",
+          "start": 259.14,
+          "end": 259.24
+        },
+        {
+          "text": "love",
+          "start": 259.24,
+          "end": 259.5
+        },
+        {
+          "text": "of",
+          "start": 259.5,
+          "end": 259.66
+        },
+        {
+          "text": "our",
+          "start": 259.66,
+          "end": 259.94
+        },
+        {
+          "text": "own,",
+          "start": 259.94,
+          "end": 260.38
+        }
+      ]
+    },
+    {
+      "text": "With you beside me, I'm already home.",
+      "start": 260.48,
+      "end": 263.84,
+      "words": [
+        {
+          "text": "With",
+          "start": 260.48,
+          "end": 260.5
+        },
+        {
+          "text": "you",
+          "start": 260.5,
+          "end": 260.72
+        },
+        {
+          "text": "beside",
+          "start": 260.72,
+          "end": 261.14
+        },
+        {
+          "text": "me,",
+          "start": 261.14,
+          "end": 261.58
+        },
+        {
+          "text": "I'm",
+          "start": 261.58,
+          "end": 262.16
+        },
+        {
+          "text": "already",
+          "start": 262.16,
+          "end": 263.08
+        },
+        {
+          "text": "home.",
+          "start": 263.08,
+          "end": 263.84
+        }
+      ]
+    },
+    {
+      "text": "May heaven bless the years to come,",
+      "start": 263.86,
+      "end": 266.44,
+      "words": [
+        {
+          "text": "May",
+          "start": 263.86,
+          "end": 263.96
+        },
+        {
+          "text": "heaven",
+          "start": 263.96,
+          "end": 264.26
+        },
+        {
+          "text": "bless",
+          "start": 264.26,
+          "end": 264.58
+        },
+        {
+          "text": "the",
+          "start": 264.58,
+          "end": 264.96
+        },
+        {
+          "text": "years",
+          "start": 264.96,
+          "end": 265.42
+        },
+        {
+          "text": "to",
+          "start": 265.42,
+          "end": 265.74
+        },
+        {
+          "text": "come,",
+          "start": 265.74,
+          "end": 266.44
+        }
+      ]
+    },
+    {
+      "text": "Two different worlds, forever one.",
+      "start": 267.22,
+      "end": 271.92,
+      "words": [
+        {
+          "text": "Two",
+          "start": 267.22,
+          "end": 267.26
+        },
+        {
+          "text": "different",
+          "start": 267.26,
+          "end": 267.76
+        },
+        {
+          "text": "worlds,",
+          "start": 267.76,
+          "end": 269.72
+        },
+        {
+          "text": "forever",
+          "start": 269.72,
+          "end": 270.5
+        },
+        {
+          "text": "one.",
+          "start": 270.5,
+          "end": 271.92
+        }
+      ]
+    },
+    {
+      "text": "So let the Christmas bells keep ringing,",
+      "start": 273.9,
+      "end": 277.04,
+      "words": [
+        {
+          "text": "So",
+          "start": 273.9,
+          "end": 274.0
+        },
+        {
+          "text": "let",
+          "start": 274.0,
+          "end": 274.24
+        },
+        {
+          "text": "the",
+          "start": 274.24,
+          "end": 274.46
+        },
+        {
+          "text": "Christmas",
+          "start": 274.46,
+          "end": 275.04
+        },
+        {
+          "text": "bells",
+          "start": 275.04,
+          "end": 275.58
+        },
+        {
+          "text": "keep",
+          "start": 275.58,
+          "end": 276.0
+        },
+        {
+          "text": "ringing,",
+          "start": 276.0,
+          "end": 277.04
+        }
+      ]
+    },
+    {
+      "text": "Let the whole world sing along,",
+      "start": 277.48,
+      "end": 281.32,
+      "words": [
+        {
+          "text": "Let",
+          "start": 277.48,
+          "end": 277.52
+        },
+        {
+          "text": "the",
+          "start": 277.52,
+          "end": 277.82
+        },
+        {
+          "text": "whole",
+          "start": 277.82,
+          "end": 278.22
+        },
+        {
+          "text": "world",
+          "start": 278.22,
+          "end": 278.9
+        },
+        {
+          "text": "sing",
+          "start": 278.9,
+          "end": 279.28
+        },
+        {
+          "text": "along,",
+          "start": 279.28,
+          "end": 281.32
+        }
+      ]
+    },
+    {
+      "text": "Merry Christmas, my stubborn darling,",
+      "start": 281.36,
+      "end": 287.08,
+      "words": [
+        {
+          "text": "Merry",
+          "start": 281.36,
+          "end": 281.84
+        },
+        {
+          "text": "Christmas,",
+          "start": 281.84,
+          "end": 282.82
+        },
+        {
+          "text": "my",
+          "start": 283.14,
+          "end": 283.52
+        },
+        {
+          "text": "stubborn",
+          "start": 283.52,
+          "end": 284.34
+        },
+        {
+          "text": "darling,",
+          "start": 284.34,
+          "end": 287.08
+        }
+      ]
+    },
+    {
+      "text": "This will always be our song.",
+      "start": 287.66,
+      "end": 293.32,
+      "words": [
+        {
+          "text": "This",
+          "start": 287.66,
+          "end": 287.7
+        },
+        {
+          "text": "will",
+          "start": 287.7,
+          "end": 288.04
+        },
+        {
+          "text": "always",
+          "start": 288.04,
+          "end": 289.22
+        },
+        {
+          "text": "be",
+          "start": 289.22,
+          "end": 290.34
+        },
+        {
+          "text": "our",
+          "start": 290.34,
+          "end": 291.08
+        },
+        {
+          "text": "song.",
+          "start": 291.08,
+          "end": 293.32
+        }
+      ]
+    }
+  ]
+}
