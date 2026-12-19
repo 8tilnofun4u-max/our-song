@@ -1,0 +1,557 @@
+[
+  {
+    "id": "two-worlds",
+    "title": "Two Worlds, One Home",
+    "artist": "Attila",
+    "src": "music/two-worlds-one-home.mp3",
+    "duration": 307.9,
+    "lyrics": "lyrics.json",
+    "featured": true
+  },
+  {
+    "id": "4c4abdccb6926fff",
+    "title": "All I Want For Christmas",
+    "artist": "Samantha Mumba",
+    "src": "music/4c4abdccb6926fff.mp3",
+    "duration": 243.46
+  },
+  {
+    "id": "37903af2d76ad56f",
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "src": "music/37903af2d76ad56f.mp3",
+    "duration": 242.33
+  },
+  {
+    "id": "8dcf59d4d11a92e2",
+    "title": "Angels We Have Heard On High",
+    "artist": "Christina Aguilera",
+    "src": "music/8dcf59d4d11a92e2.mp3",
+    "duration": 251.56
+  },
+  {
+    "id": "096bc0c919a088cf",
+    "title": "Another Lonely Christmas",
+    "artist": "Prince And The Revolution",
+    "src": "music/096bc0c919a088cf.mp3",
+    "duration": 288.71
+  },
+  {
+    "id": "ec6fa5b6305c4c66",
+    "title": "A Winter's Tale",
+    "artist": "David Essex",
+    "src": "music/ec6fa5b6305c4c66.mp3",
+    "duration": 252.4
+  },
+  {
+    "id": "25bce018e7fade97",
+    "title": "Baby, It's Cold Outside",
+    "artist": "Vanessa Williams & Bobby Caldwell",
+    "src": "music/25bce018e7fade97.mp3",
+    "duration": 252.06
+  },
+  {
+    "id": "56088037af613c81",
+    "title": "Babys First Christmas",
+    "artist": "Connie Francis",
+    "src": "music/56088037af613c81.mp3",
+    "duration": 147.23
+  },
+  {
+    "id": "bbb2672d99a2ccb9",
+    "title": "Blue Christmas",
+    "artist": "Johnny Cash",
+    "src": "music/bbb2672d99a2ccb9.mp3",
+    "duration": 144.07
+  },
+  {
+    "id": "27ff4e2a1c683530",
+    "title": "Cantique De Nmel (O Holy Night)",
+    "artist": "Whitney Houston",
+    "src": "music/27ff4e2a1c683530.mp3",
+    "duration": 230.09
+  },
+  {
+    "id": "4601b55f953f6e1f",
+    "title": "Christmas Everyday",
+    "artist": "Smokey Robinson And The Miracles",
+    "src": "music/4601b55f953f6e1f.mp3",
+    "duration": 159.37
+  },
+  {
+    "id": "3304a9aab907061a",
+    "title": "Christmas Is The Time Of The Year",
+    "artist": "David Pomeranz",
+    "src": "music/3304a9aab907061a.mp3",
+    "duration": 169.93
+  },
+  {
+    "id": "190c55f4114621b7",
+    "title": "Christmas Star",
+    "artist": "David Pomeranz",
+    "src": "music/190c55f4114621b7.mp3",
+    "duration": 318.12
+  },
+  {
+    "id": "a9c9b7edce650a53",
+    "title": "Christmas Time",
+    "artist": "Bryan Adams",
+    "src": "music/a9c9b7edce650a53.mp3",
+    "duration": 247.22
+  },
+  {
+    "id": "323303af8d12d618",
+    "title": "Christmas Time Again",
+    "artist": "Lynyrd Skynyrd",
+    "src": "music/323303af8d12d618.mp3",
+    "duration": 273.24
+  },
+  {
+    "id": "bd0511c5d95def83",
+    "title": "Christmas Will Be Just Another",
+    "artist": "Brenda Lee",
+    "src": "music/bd0511c5d95def83.mp3",
+    "duration": 146.55
+  },
+  {
+    "id": "934a747af142d9e3",
+    "title": "Country Christmas",
+    "artist": "Loretta Lynn",
+    "src": "music/934a747af142d9e3.mp3",
+    "duration": 127.24
+  },
+  {
+    "id": "eb7d381dc7aa2da9",
+    "title": "Do They Know It's Christmas",
+    "artist": "Band Aid",
+    "src": "music/eb7d381dc7aa2da9.mp3",
+    "duration": 231.03
+  },
+  {
+    "id": "145a6f8c635b135c",
+    "title": "Do You Hear What I Hear",
+    "artist": "Johnny Mathis",
+    "src": "music/145a6f8c635b135c.mp3",
+    "duration": 202.27
+  },
+  {
+    "id": "a27c14cb84a6878f",
+    "title": "Driving Home For Christmas",
+    "artist": "Chris Rea",
+    "src": "music/a27c14cb84a6878f.mp3",
+    "duration": 237.3
+  },
+  {
+    "id": "46f465d41953b757",
+    "title": "Fairytale Of New York",
+    "artist": "Ronan Keating feat. Moira Brennan",
+    "src": "music/46f465d41953b757.mp3",
+    "duration": 285.2
+  },
+  {
+    "id": "7f44bcca421abb77",
+    "title": "Frosty The Snowman",
+    "artist": "Perry Como",
+    "src": "music/7f44bcca421abb77.mp3",
+    "duration": 141.79
+  },
+  {
+    "id": "6fbdeffc6812c86f",
+    "title": "Frosty The Snowman Rudolph The Red Nosed Reindeer",
+    "artist": "All-4-One",
+    "src": "music/6fbdeffc6812c86f.mp3",
+    "duration": 245.05
+  },
+  {
+    "id": "0899f534a2325d12",
+    "title": "God Rest Ye Merry Gentlemen",
+    "artist": "Charlotte Church",
+    "src": "music/0899f534a2325d12.mp3",
+    "duration": 121.52
+  },
+  {
+    "id": "ea29a13085f0b7fc",
+    "title": "Happy X-Mas (War Is Over)",
+    "artist": "John & Yoko & The Plastic Ono Band",
+    "src": "music/ea29a13085f0b7fc.mp3",
+    "duration": 213.39
+  },
+  {
+    "id": "8c4f0b6f30b974b8",
+    "title": "Happy New Year",
+    "artist": "A-Teens",
+    "src": "music/8c4f0b6f30b974b8.mp3",
+    "duration": 263.39
+  },
+  {
+    "id": "3725b91a2827cde7",
+    "title": "Hark The Herald Angels Sing",
+    "artist": "Jessica Simpson",
+    "src": "music/3725b91a2827cde7.mp3",
+    "duration": 192.94
+  },
+  {
+    "id": "c511c61a665716c7",
+    "title": "Have Yourself A Merry Little Christmas",
+    "artist": "Luther Vandross",
+    "src": "music/c511c61a665716c7.mp3",
+    "duration": 305.55
+  },
+  {
+    "id": "0d4d0397dd81ad79",
+    "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+    "artist": "Elvis Presley",
+    "src": "music/0d4d0397dd81ad79.mp3",
+    "duration": 117.08
+  },
+  {
+    "id": "cff0f8abf3911b52",
+    "title": "Hey Santa Claus",
+    "artist": "The Moonglows",
+    "src": "music/cff0f8abf3911b52.mp3",
+    "duration": 144.85
+  },
+  {
+    "id": "0f1c022a42979a24",
+    "title": "Hijo De La Luna (Sentimento Mix)",
+    "artist": "Loona",
+    "src": "music/0f1c022a42979a24.mp3",
+    "duration": 248.01
+  },
+  {
+    "id": "431a6865daa41984",
+    "title": "I Saw Mommy Kissing Santa Claus",
+    "artist": "The Jackson 5",
+    "src": "music/431a6865daa41984.mp3",
+    "duration": 182.02
+  },
+  {
+    "id": "a2c7ac632ef0bd07",
+    "title": "Its The Most Wonderful Time Of The Year",
+    "artist": "Andy Williams",
+    "src": "music/a2c7ac632ef0bd07.mp3",
+    "duration": 154.07
+  },
+  {
+    "id": "1bee97204bca1f79",
+    "title": "I Want To Come Home For Christmas",
+    "artist": "Marvin Gaye",
+    "src": "music/1bee97204bca1f79.mp3",
+    "duration": 209.08
+  },
+  {
+    "id": "188eb56fcf7f11b3",
+    "title": "I Won't Be Home For Christmas",
+    "artist": "Blink 182",
+    "src": "music/188eb56fcf7f11b3.mp3",
+    "duration": 196.15
+  },
+  {
+    "id": "7efd6bead5249160",
+    "title": "Jingle Bell Rock",
+    "artist": "Neil Diamond",
+    "src": "music/7efd6bead5249160.mp3",
+    "duration": 112.51
+  },
+  {
+    "id": "6a92c0153b17e652",
+    "title": "Jingle Bells",
+    "artist": "Frank Sinatra",
+    "src": "music/6a92c0153b17e652.mp3",
+    "duration": 158.12
+  },
+  {
+    "id": "0cf1f645f05e7a29",
+    "title": "Joy To The World",
+    "artist": "Hillsong Church",
+    "src": "music/0cf1f645f05e7a29.mp3",
+    "duration": 247.72
+  },
+  {
+    "id": "f1040b94e611938a",
+    "title": "Last Christmas",
+    "artist": "Wham!",
+    "src": "music/f1040b94e611938a.mp3",
+    "duration": 262.97
+  },
+  {
+    "id": "2138c6c1af85aef5",
+    "title": "Let It Snow Let It Snow Let It Snow",
+    "artist": "Gloria Estefan",
+    "src": "music/2138c6c1af85aef5.mp3",
+    "duration": 236.93
+  },
+  {
+    "id": "584625b53ad37d43",
+    "title": "Little Bright Star",
+    "artist": "Diana Ross And The Supremes",
+    "src": "music/584625b53ad37d43.mp3",
+    "duration": 146.89
+  },
+  {
+    "id": "521a6d4e3208faa1",
+    "title": "Little Christmas Tree",
+    "artist": "Michael Jackson",
+    "src": "music/521a6d4e3208faa1.mp3",
+    "duration": 217.94
+  },
+  {
+    "id": "c6b96956a3b27245",
+    "title": "Little Drummer Boy",
+    "artist": "New Kids On The Block",
+    "src": "music/c6b96956a3b27245.mp3",
+    "duration": 254.77
+  },
+  {
+    "id": "1eb0b423805630ce",
+    "title": "Lonely This Christmas",
+    "artist": "Mud",
+    "src": "music/1eb0b423805630ce.mp3",
+    "duration": 213.73
+  },
+  {
+    "id": "c0c0eb62f29f343a",
+    "title": "Marys Boy Child",
+    "artist": "Harry Belafonte",
+    "src": "music/c0c0eb62f29f343a.mp3",
+    "duration": 262.3
+  },
+  {
+    "id": "3e0d39867a29a693",
+    "title": "Merry Christmas Everybody",
+    "artist": "SLADE",
+    "src": "music/3e0d39867a29a693.mp3",
+    "duration": 205.92
+  },
+  {
+    "id": "b1c28e71fc97bad5",
+    "title": "Merry Christmas Everyone",
+    "artist": "Shakin'Stevens",
+    "src": "music/b1c28e71fc97bad5.mp3",
+    "duration": 221.44
+  },
+  {
+    "id": "8e5d343eb8b6d477",
+    "title": "Merry Christmas, Happy Holidays",
+    "artist": "'N Sync",
+    "src": "music/8e5d343eb8b6d477.mp3",
+    "duration": 252.79
+  },
+  {
+    "id": "c4d47ec8ac4db323",
+    "title": "Merry Christmas Strait To You",
+    "artist": "George Strait",
+    "src": "music/c4d47ec8ac4db323.mp3",
+    "duration": 160.18
+  },
+  {
+    "id": "bbfdae78748fe28a",
+    "title": "Mistletoe And Wine",
+    "artist": "Cliff Richard",
+    "src": "music/bbfdae78748fe28a.mp3",
+    "duration": 244.17
+  },
+  {
+    "id": "529f86b3af5da6d1",
+    "title": "Navidad (Christmas)",
+    "artist": "Loona",
+    "src": "music/529f86b3af5da6d1.mp3",
+    "duration": 248.45
+  },
+  {
+    "id": "4aba6b3013fb58b6",
+    "title": "O Come All Ye Faithful",
+    "artist": "Luther Vandross",
+    "src": "music/4aba6b3013fb58b6.mp3",
+    "duration": 259.6
+  },
+  {
+    "id": "ee8ca3a4b7b8ddd9",
+    "title": "O Little Town Of Bethlehem",
+    "artist": "Willie Nelson",
+    "src": "music/ee8ca3a4b7b8ddd9.mp3",
+    "duration": 88.48
+  },
+  {
+    "id": "c7f7f8dc04e7b6b1",
+    "title": "Perfect Christmas",
+    "artist": "S Club 7",
+    "src": "music/c7f7f8dc04e7b6b1.mp3",
+    "duration": 275.2
+  },
+  {
+    "id": "d9d4b4a21987228f",
+    "title": "Please Come Home For Christmas",
+    "artist": "James Brown",
+    "src": "music/d9d4b4a21987228f.mp3",
+    "duration": 202.71
+  },
+  {
+    "id": "c175d368cf077c51",
+    "title": "Religious Love",
+    "artist": "R. Kelly",
+    "src": "music/c175d368cf077c51.mp3",
+    "duration": 250.64
+  },
+  {
+    "id": "64a33b81271f74ed",
+    "title": "Rockin Around The Christmas Tree",
+    "artist": "Hi-5",
+    "src": "music/64a33b81271f74ed.mp3",
+    "duration": 108.51
+  },
+  {
+    "id": "a46792674c12b8e9",
+    "title": "Rudolph, The Red-Nosed Reindeer",
+    "artist": "Ella Fitzgerald",
+    "src": "music/a46792674c12b8e9.mp3",
+    "duration": 173.22
+  },
+  {
+    "id": "86f4d0ba36385f09",
+    "title": "Run Rudolph Run",
+    "artist": "Chuck Berry",
+    "src": "music/86f4d0ba36385f09.mp3",
+    "duration": 165.04
+  },
+  {
+    "id": "ce11487c90d21985",
+    "title": "Santa Baby",
+    "artist": "The Pussycat Dolls",
+    "src": "music/ce11487c90d21985.mp3",
+    "duration": 180.66
+  },
+  {
+    "id": "060862fa22e3ab43",
+    "title": "Santa Claus Is Comin To Town",
+    "artist": "Bruce Springsteen",
+    "src": "music/060862fa22e3ab43.mp3",
+    "duration": 269.98
+  },
+  {
+    "id": "51a1b57fc602d6ff",
+    "title": "Santa Please",
+    "artist": "Toni Braxton",
+    "src": "music/51a1b57fc602d6ff.mp3",
+    "duration": 264.78
+  },
+  {
+    "id": "3898bc6f3ab27db0",
+    "title": "Silent Night, Holy Night",
+    "artist": "Mahalia Jackson",
+    "src": "music/3898bc6f3ab27db0.mp3",
+    "duration": 305.24
+  },
+  {
+    "id": "1574fa92b2c3c4f2",
+    "title": "Silver Bells",
+    "artist": "Kenny Chesney",
+    "src": "music/1574fa92b2c3c4f2.mp3",
+    "duration": 245.11
+  },
+  {
+    "id": "77ab5060fc63520b",
+    "title": "Sleigh Ride",
+    "artist": "Diana Krall",
+    "src": "music/77ab5060fc63520b.mp3",
+    "duration": 205.79
+  },
+  {
+    "id": "2615ec88f4346857",
+    "title": "Step Into Christmas",
+    "artist": "Elton John",
+    "src": "music/2615ec88f4346857.mp3",
+    "duration": 271.26
+  },
+  {
+    "id": "6ea183a68409c9b5",
+    "title": "Thank God It's Christmas",
+    "artist": "Queen",
+    "src": "music/6ea183a68409c9b5.mp3",
+    "duration": 256.86
+  },
+  {
+    "id": "63871aa54ddb8639",
+    "title": "The Christmas Song",
+    "artist": "Ella Fitzgerald",
+    "src": "music/63871aa54ddb8639.mp3",
+    "duration": 181.05
+  },
+  {
+    "id": "171c9342e1432a99",
+    "title": "The Gift Of Christmas",
+    "artist": "Child Liners",
+    "src": "music/171c9342e1432a99.mp3",
+    "duration": 242.49
+  },
+  {
+    "id": "e42ab2cd963d8f85",
+    "title": "The Power Of Love",
+    "artist": "Frankie goes to hollywood",
+    "src": "music/e42ab2cd963d8f85.mp3",
+    "duration": 329.51
+  },
+  {
+    "id": "1bc36f171eb902bc",
+    "title": "This Christmas",
+    "artist": "Patti Labelle",
+    "src": "music/1bc36f171eb902bc.mp3",
+    "duration": 262.09
+  },
+  {
+    "id": "8f3397c898772b28",
+    "title": "This Gift",
+    "artist": "98°",
+    "src": "music/8f3397c898772b28.mp3",
+    "duration": 247.22
+  },
+  {
+    "id": "0871198aee0bf490",
+    "title": "Twelve Days Of Christmas",
+    "artist": "The Andrews Sisters And Bing Cro",
+    "src": "music/0871198aee0bf490.mp3",
+    "duration": 202.89
+  },
+  {
+    "id": "a3cbacbe356fb9cf",
+    "title": "What Christmas Means To Me",
+    "artist": "Stevie Wonder",
+    "src": "music/a3cbacbe356fb9cf.mp3",
+    "duration": 150.05
+  },
+  {
+    "id": "6034985e3c9dd6fb",
+    "title": "When A Child Is Born",
+    "artist": "Il Divo",
+    "src": "music/6034985e3c9dd6fb.mp3",
+    "duration": 179.2
+  },
+  {
+    "id": "3f0c51135d8254b9",
+    "title": "White Christmas",
+    "artist": "Bing Crosby",
+    "src": "music/3f0c51135d8254b9.mp3",
+    "duration": 184.95
+  },
+  {
+    "id": "6918020b546f174c",
+    "title": "Why Do They Feel So Sad On Christmas",
+    "artist": "Orange Blue Feat. Vail",
+    "src": "music/6918020b546f174c.mp3",
+    "duration": 213.16
+  },
+  {
+    "id": "079a6ad8b599318b",
+    "title": "Winter Wonderland",
+    "artist": "Doris Day",
+    "src": "music/079a6ad8b599318b.mp3",
+    "duration": 177.5
+  },
+  {
+    "id": "5ccc88c81c044340",
+    "title": "Wonderful Christmas Time",
+    "artist": "Paul McCartney & Wings",
+    "src": "music/5ccc88c81c044340.mp3",
+    "duration": 225.67
+  }
+]

@@ -1,0 +1,47 @@
+:root{color-scheme:dark;--cream:#fff0d6;--muted:#c9b5a9;--gold:#e4b979;--green:#99e7a5;--border:#b3865733}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;color:var(--cream);background:radial-gradient(ellipse at 48% 20%,#59302377,transparent 58%),radial-gradient(ellipse at 0% 100%,#263d2c44,transparent 50%),#190f17;font:16px/1.6 Georgia,'Times New Roman',serif}
+.greeting{text-align:center;padding:25px 16px 21px;color:var(--gold);font:11px/1.6 system-ui,sans-serif;letter-spacing:.23em;text-transform:uppercase}
+.star{padding:0 12px;font-size:19px;vertical-align:middle}
+.layout{max-width:1540px;margin:0 auto;display:grid;grid-template-columns:minmax(265px,1fr) minmax(320px,1.35fr) minmax(285px,1fr);gap:30px;padding:12px 32px 32px;align-items:start}
+.panel{background:linear-gradient(145deg,#fff1d609,#fff1d603);border:1px solid var(--border);border-radius:20px;padding:22px 18px;min-width:0}
+.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h2{font-size:21px;font-weight:normal;line-height:1.3;margin:0;color:var(--cream)}
+.live-label,.count{font:9px/1.5 system-ui,sans-serif;letter-spacing:.12em;color:var(--gold);white-space:nowrap}
+.count{font-size:11px}.panel-note{font:12px/1.6 system-ui,sans-serif;color:var(--muted);margin:10px 0 16px}
+.lyrics-scroll{height:min(68vh,750px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#b3865755 transparent;padding:8px 8px 30vh 0;overscroll-behavior:contain}
+.lyric-line{display:block;width:100%;border:0;background:none;color:var(--cream);text-align:left;font:18px/1.9 Georgia,serif;padding:14px 5px 12px 2px;cursor:pointer;border-radius:8px;transition:background .2s}
+.lyric-line:hover{background:#ffffff08}.lyric-line.current{background:#ffffff06}
+.lyric-word{display:inline-block;position:relative;transition:color .12s;text-wrap:nowrap}
+.lyric-word.past,.lyric-word.active{color:var(--green)}
+.lyric-word.active::before,.lyric-word.waiting::before{content:'';position:absolute;left:45%;top:-5px;width:7px;height:7px;background:var(--green);box-shadow:0 0 12px #80f5a888;border-radius:50%;animation:hop .5s ease-in-out infinite alternate}
+.lyric-word.waiting::before{animation:none;opacity:.65}
+@keyframes hop{from{transform:translateY(-2px)}to{transform:translateY(-9px)}}
+.dedication{text-align:center;min-width:0;padding:0 4px}
+.photo-frame{border-radius:20px;padding:7px;border:1px solid #e4b97955;background:#e4b97909;box-shadow:0 16px 80px #0005,0 0 50px #c0853320}
+.photo-frame img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:13px}
+.eyebrow{font:10px/1.6 system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:25px 0 10px}
+h1{font-size:clamp(32px,3.2vw,52px);font-style:italic;line-height:1.15;font-weight:normal;margin:0;text-wrap:balance}
+.artist{color:var(--gold);margin:12px 0 20px;font-size:18px}.player-wrap{width:100%;max-width:440px;margin:auto}
+audio{display:block;width:100%;height:44px;color-scheme:light}
+.player-message{font:12px/1.6 system-ui,sans-serif;color:var(--muted);min-height:20px;margin:12px 0}
+.signature{font-size:14px;font-style:italic;color:var(--muted);margin:25px 0 10px}.signature span{color:var(--gold);padding-left:6px}
+.search-label{display:block;font:11px system-ui,sans-serif;color:var(--muted);margin:18px 0 7px}
+input[type=search]{width:100%;padding:11px 12px;border-radius:9px;border:1px solid var(--border);background:#100d1266;color:var(--cream);font:12px/1.5 system-ui,sans-serif;margin-bottom:15px}
+input::placeholder{color:#c9b5a980}
+.song-list{max-height:68vh;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#b3865755 transparent;padding-right:3px;overscroll-behavior:contain}
+.track{display:flex;align-items:center;width:100%;gap:12px;padding:14px 11px;text-align:left;background:none;border:1px solid transparent;border-bottom-color:#b386571c;color:var(--cream);border-radius:9px;cursor:pointer}
+.track:hover{background:#fff0d609}.track.selected{background:#8c62381f;border:1px solid #d5ab6955}
+.track.featured{margin-bottom:13px;padding:17px 11px;border:1px solid #d5ab6940;background:linear-gradient(135deg,#b9843528,#ffffff03)}
+.track.featured .track-title{font-size:20px;line-height:1.3}.track-info{flex:1;min-width:0}
+.track-title{display:block;font:15px/1.4 Georgia,serif}.track-artist{display:block;font:11px/1.6 system-ui,sans-serif;color:var(--muted);margin-top:4px}
+.track-icon{color:var(--gold);width:15px;flex-shrink:0;font:14px system-ui,sans-serif}.track-meta{display:flex;align-items:flex-end;flex-direction:column;gap:6px;flex-shrink:0}
+.duration{font:10px system-ui,sans-serif;color:var(--muted)}
+.lyrics-badge{font:9px/1.4 system-ui,sans-serif;color:var(--green);border:1px solid #99e7a544;padding:2px 6px;border-radius:20px;letter-spacing:.02em}
+footer{padding:5px 20px 24px;text-align:center;color:#c9b5a970;font:10px/1.6 system-ui,sans-serif;letter-spacing:.08em}
+[hidden]{display:none!important}.layout.without-lyrics{grid-template-columns:minmax(320px,1.35fr) minmax(285px,1fr);max-width:1100px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(min-width:1051px){.panel{position:sticky;top:22px}}
+@media(max-width:1050px){.layout{grid-template-columns:minmax(260px,1fr) minmax(280px,1.1fr);gap:22px;padding:10px 24px 24px}.dedication{grid-column:1;grid-row:1}.playlist-panel{grid-column:2;grid-row:1 / span 2}.lyrics-panel{grid-column:1;grid-row:2}.lyrics-scroll{height:400px;padding-bottom:160px}.song-list{max-height:1000px}.photo-frame{max-width:520px;margin:auto}}
+@media(max-width:650px){.greeting{font-size:9px;letter-spacing:.14em;padding:18px 4px 12px}.star{padding:0 5px}.layout,.layout.without-lyrics{display:flex;flex-direction:column;gap:22px;padding:8px 16px 22px}.dedication{order:0;width:100%;padding:0}.lyrics-panel{order:1;width:100%}.playlist-panel{order:2;width:100%}.photo-frame{max-width:420px}.eyebrow{margin-top:20px}h1{font-size:37px}.panel{padding:20px 16px}.lyrics-scroll{height:340px;padding-bottom:160px}.song-list{max-height:520px}.lyric-line{font-size:19px}.signature{margin-top:18px}.track{padding:16px 10px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;scroll-behavior:auto!important;transition:none!important}}

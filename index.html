@@ -1,25 +1,41 @@
 <!doctype html>
 <html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Our song</title>
-<style>
-body{margin:0;display:grid;place-items:center;min-height:100svh;background:radial-gradient(ellipse at 50% 34%,#583627,transparent 52%),#140e18;color:#fff4df;text-align:center;font:20px/1.6 Georgia,serif}
-main{padding:24px}svg{width:160px;color:#ffda99;filter:drop-shadow(0 0 14px #ff983d)}
-h1{font:italic clamp(48px,12vw,84px) Georgia;margin:18px 0}
-small{display:block;color:#ffda99;font:12px system-ui;letter-spacing:.24em;text-transform:uppercase}
-audio{max-width:85vw;margin-top:24px}
-</style>
-<main>
-<svg viewBox="0 0 160 142" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-<circle cx="80" cy="69" r="52"/><path d="M80 17V0M68 17V9H92V17M80 92C13 48 69 34 80 59C91 34 147 48 80 92Z" fill="currentColor"/>
-<path d="M12 30v20M2 40h20M144 89v24M132 101h24M34 118v14M27 125h14"/>
-</svg>
-<small>For my love</small>
-<h1>Our song</h1>
-<p id="note">A little Christmas music while<br>our own song is on its way.</p>
-<p>Thank God It's Christmas &mdash; Queen</p>
-<audio controls preload="metadata" src="song.mp3" aria-label="Play Thank God It's Christmas by Queen">Your browser does not support audio playback. <a href="song.mp3">Open the song</a>.</audio>
-</main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#190f17">
+  <title>Two Worlds, One Home · Attila</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="greeting"><span class="star" aria-hidden="true">✧</span> A little Christmas, just for us <span class="star" aria-hidden="true">✧</span></header>
+  <main class="layout" id="layout">
+    <section class="panel lyrics-panel" id="lyrics-panel" aria-labelledby="lyrics-heading">
+      <div class="panel-heading"><h2 id="lyrics-heading">Sing along</h2><span class="live-label">OUR WORDS</span></div>
+      <p class="panel-note" id="lyric-note">Follow the green light. Tap a line to sing it again.</p>
+      <div class="lyrics-scroll" id="lyrics" tabindex="0" aria-label="Song lyrics"></div>
+    </section>
+    <section class="dedication" aria-label="Now playing">
+      <div class="photo-frame"><img src="our-christmas.webp" width="1254" height="1254" alt="The two of us together in a glowing Christmas scene"></div>
+      <p class="eyebrow">For my love</p>
+      <h1 id="song-title">Two Worlds, One Home</h1>
+      <p class="artist" id="artist">Attila</p>
+      <div class="player-wrap">
+        <audio id="player" controls preload="metadata" src="music/two-worlds-one-home.mp3" aria-label="Music player"></audio>
+        <p class="player-message" id="player-message" role="status">Press play. This one is for you.</p>
+      </div>
+      <p class="signature">Two different worlds, forever one. <span aria-hidden="true">♡</span></p>
+    </section>
+    <section class="panel playlist-panel" aria-labelledby="playlist-heading">
+      <div class="panel-heading"><h2 id="playlist-heading">Our Christmas playlist</h2><span id="song-count" class="count"></span></div>
+      <label class="search-label" for="search">Find a song or artist</label>
+      <input id="search" type="search" placeholder="Find a little Christmas magic…" autocomplete="off">
+      <div class="song-list" id="song-list" aria-label="Choose a song"></div>
+      <p id="no-results" hidden>No songs found. Try another title or artist.</p>
+    </section>
+  </main>
+  <footer>Made with love, for all our Christmases.</footer>
+</body>
 </html>
